@@ -1,0 +1,22 @@
+# UnixNodes VPS Manager Bot Configuration
+# Replace the values below with your actual credentials
+
+# Discord Bot Token (Get from https://discord.com/developers/applications)
+DISCORD_TOKEN=your_bot_token_here
+
+# Main Admin Discord User ID (Right-click your profile in Discord with Developer Mode enabled)
+MAIN_ADMIN_ID=0
+
+# Optional: VPS User Role ID
+# VPS_USER_ROLE_ID=0
+
+# Monitoring Thresholds
+CPU_THRESHOLD=90.0
+VPS_CPU_THRESHOLD=95.0
+VPS_RAM_THRESHOLD=95.0
+
+# Check Intervals (seconds)
+VPS_CHECK_INTERVAL=600
+
+# LXC Storage Pool
+LXC_STORAGE_POOL=default
